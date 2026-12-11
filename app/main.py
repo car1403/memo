@@ -4,7 +4,7 @@ from zoneinfo import ZoneInfo
 from fastapi import FastAPI, HTTPException
 from .memo_model import MemoCreateModel
 
-app = FastAPI(title="Memo API Server")
+app = FastAPI(title="Memo API Server", description="Memo API Server")
 
 record = dict()  # {}
 
